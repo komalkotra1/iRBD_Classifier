@@ -1,0 +1,8 @@
+*.csv
+*.zip
+*.pdf
+*.png
+data/raw/
+archive/
+.venv/
+.DS_Store
