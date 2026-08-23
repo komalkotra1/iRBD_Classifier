@@ -1,12 +1,8 @@
-# iRBD Classifier — Project README
+# iRBD Classifier
 
 This document explains the whole repo: what every file does, what order to run things in, and the key decisions/findings made while building it. Read this whenever you've lost track of what's going on.
 
----
 
-## The big idea
-
-Raw motion-capture data flows through a pipeline of steps. Each step is a short notebook that calls reusable functions from `src/`, and saves its output as a checkpoint file for the next step to read. Nothing is one giant script anymore.
 
 ```
 data/raw/*.csv
